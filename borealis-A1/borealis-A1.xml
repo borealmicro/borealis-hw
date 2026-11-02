@@ -1,0 +1,2117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>borealis-A1.kicad_sch</source>
+    <date>2026-08-13T22:58:10</date>
+    <tool>Eeschema 10.0.3</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>borealis-A1.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>4.7uF 35V</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Part Number">GRM188R6YA475KE15D</field>
+        <field name="Manufacturer">Murata Electronics</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Part Number" value="GRM188R6YA475KE15D"/>
+      <property name="Manufacturer" value="Murata Electronics"/>
+      <property name="Sheetname" value="borealis-A1"/>
+      <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f83bc528-bf97-4b54-b4d1-19ac348da72a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>22uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Part Number">CL10A226MQ8NRNE</field>
+        <field name="Manufacturer">Samsung Electro-Mechanics</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Part Number" value="CL10A226MQ8NRNE"/>
+      <property name="Manufacturer" value="Samsung Electro-Mechanics"/>
+      <property name="Sheetname" value="borealis-A1"/>
+      <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>687aff2f-7341-49c9-9ef3-a533efeb35f7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>22uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Part Number">CL10A226MQ8NRNE</field>
+        <field name="Manufacturer">Samsung Electro-Mechanics</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Part Number" value="CL10A226MQ8NRNE"/>
+      <property name="Manufacturer" value="Samsung Electro-Mechanics"/>
+      <property name="Sheetname" value="borealis-A1"/>
+      <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>69cf83d0-d67e-4f4e-9ccf-4daf4366bfa4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>0.1uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Part Number">CL10B104KB8NNNC</field>
+        <field name="Manufacturer">Samsung Electro-Mechanics</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Part Number" value="CL10B104KB8NNNC"/>
+      <property name="Manufacturer" value="Samsung Electro-Mechanics"/>
+      <property name="Sheetname" value="borealis-A1"/>
+      <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8ff2ef2b-fbe1-48ca-a1af-ee52066960d4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">Samsung Electro-Mechanics</field>
+        <field name="Part Number">CL10B105KP8NNNC</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Samsung Electro-Mechanics"/>
+      <property name="Part Number" value="CL10B105KP8NNNC"/>
+      <property name="Sheetname" value="borealis-A1"/>
+      <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>78f63aef-1192-4f2d-a2b9-d36f20cec5f2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">Samsung Electro-Mechanics</field>
+        <field name="Part Number">CL10B105KP8NNNC</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Samsung Electro-Mechanics"/>
+      <property name="Part Number" value="CL10B105KP8NNNC"/>
+      <property name="Sheetname" value="borealis-A1"/>
+      <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>142ed30c-c9f6-432d-9229-fc056fee2f59</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C8">
+      <value>0.1uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">Samsung Electro-Mechanics</field>
+        <field name="Part Number">CL10B104KB8NNNC</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Samsung Electro-Mechanics"/>
+      <property name="Part Number" value="CL10B104KB8NNNC"/>
+      <property name="Sheetname" value="borealis-A1"/>
+      <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>41ee938b-5218-4b7e-8375-efce97d8ae78</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C9">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">Samsung Electro-Mechanics</field>
+        <field name="Part Number">CL10B105KP8NNNC</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Samsung Electro-Mechanics"/>
+      <property name="Part Number" value="CL10B105KP8NNNC"/>
+      <property name="Sheetname" value="borealis-A1"/>
+      <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>06c8e265-9e10-404a-86b9-a557c646fbf8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C10">
+      <value>4.7uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">Samsung Electro-Mechanics</field>
+        <field name="Part Number">CL10A475KP8NNNC</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Samsung Electro-Mechanics"/>
+      <property name="Part Number" value="CL10A475KP8NNNC"/>
+      <property name="Sheetname" value="borealis-A1"/>
+      <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>56d3083a-8b5e-447f-b6be-4534300affd2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C11">
+      <value>0.1uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">Samsung Electro-Mechanics</field>
+        <field name="Part Number">CL10B104KB8NNNC</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Samsung Electro-Mechanics"/>
+      <property name="Part Number" value="CL10B104KB8NNNC"/>
+      <property name="Sheetname" value="borealis-A1"/>
+      <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b570b15e-4f78-44c7-a387-75bc04fdcb3f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C12">
+      <value>220pF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="Manufacturer">GCM1555C1H221JA16D</field>
+        <field name="Part Number">GCM1555C1H221JA16D</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="GCM1555C1H221JA16D"/>
+      <property name="Part Number" value="GCM1555C1H221JA16D"/>
+      <property name="Sheetname" value="borealis-A1"/>
+      <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2f2e2cf1-bc86-4fb8-b349-eb931edfb38e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C13">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">Samsung Electro-Mechanics</field>
+        <field name="Part Number">CL10B105KP8NNNC</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Samsung Electro-Mechanics"/>
+      <property name="Part Number" value="CL10B105KP8NNNC"/>
+      <property name="Sheetname" value="borealis-A1"/>
+      <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4e2cdea6-fbd2-40b7-89a3-d12ac153ff10</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>LED BLUE</value>
+      <footprint>LED_SMD:LED_0603_1608Metric</footprint>
+      <fields>
+        <field name="Part Number">SMLD12BN1WT86</field>
+        <field name="Manufacturer">ROHM Semiconductor</field>
+        <field name="Footprint">LED_SMD:LED_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="LED" description="Light emitting diode"/>
+      <property name="Part Number" value="SMLD12BN1WT86"/>
+      <property name="Manufacturer" value="ROHM Semiconductor"/>
+      <property name="Sheetname" value="borealis-A1"/>
+      <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
+      <property name="ki_keywords" value="LED diode"/>
+      <property name="ki_fp_filters" value="LED* LED_SMD:* LED_THT:*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d8962778-c12e-4f23-8ffe-11ec3e77485e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D2">
+      <value>~</value>
+      <footprint>Diode_SMD:D_SOD-323</footprint>
+      <fields>
+        <field name="Part Number">CUS08F30,H3F</field>
+        <field name="Manufacturer">Toshiba</field>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="D_Schottky" description="Schottky diode"/>
+      <property name="Part Number" value="CUS08F30,H3F"/>
+      <property name="Manufacturer" value="Toshiba"/>
+      <property name="Sheetname" value="borealis-A1"/>
+      <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
+      <property name="ki_keywords" value="diode Schottky"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f9680430-d149-447c-b390-0ca87013771e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D4">
+      <value>~</value>
+      <footprint>Diode_SMD:D_SOD-323</footprint>
+      <fields>
+        <field name="Part Number">CUS08F30,H3F</field>
+        <field name="Manufacturer">Toshiba</field>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="D_Schottky" description="Schottky diode"/>
+      <property name="Part Number" value="CUS08F30,H3F"/>
+      <property name="Manufacturer" value="Toshiba"/>
+      <property name="Sheetname" value="borealis-A1"/>
+      <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
+      <property name="ki_keywords" value="diode Schottky"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ae65f4d4-0626-4567-82ab-303a2e851b15</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>USB_C_Receptacle_USB2.0_16P</value>
+      <footprint>Connector_USB:USB_C_Receptacle_GCT_USB4110</footprint>
+      <datasheet>https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8589836178129661952</datasheet>
+      <fields>
+        <field name="Part Number">TYPE-C 16P QTWT</field>
+        <field name="Manufacturer">SHOU HAN</field>
+        <field name="Footprint">Connector_USB:USB_C_Receptacle_GCT_USB4110</field>
+        <field name="Datasheet">https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8589836178129661952</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector" part="USB_C_Receptacle_USB2.0_16P" description="USB 2.0-only 16P Type-C Receptacle connector"/>
+      <property name="Part Number" value="TYPE-C 16P QTWT"/>
+      <property name="Manufacturer" value="SHOU HAN"/>
+      <property name="Sheetname" value="borealis-A1"/>
+      <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
+      <property name="ki_keywords" value="usb universal serial bus type-C USB2.0"/>
+      <property name="ki_fp_filters" value="USB*C*Receptacle*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>70550fc7-33ab-42e0-907b-08bdf96f37cc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="S1"/>
+            <pin num="A1"/>
+            <pin num="A12"/>
+            <pin num="B1"/>
+            <pin num="B12"/>
+            <pin num="A4"/>
+            <pin num="A9"/>
+            <pin num="B4"/>
+            <pin num="B9"/>
+            <pin num="A5"/>
+            <pin num="B5"/>
+            <pin num="A7"/>
+            <pin num="B7"/>
+            <pin num="A6"/>
+            <pin num="B6"/>
+            <pin num="A8"/>
+            <pin num="B8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>USB_C_Receptacle_USB2.0_16P</value>
+      <footprint>Connector_USB:USB_C_Receptacle_GCT_USB4110</footprint>
+      <datasheet>https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8589836178129661952</datasheet>
+      <fields>
+        <field name="Part Number">TYPE-C 16P QTWT</field>
+        <field name="Manufacturer">SHOU HAN</field>
+        <field name="Footprint">Connector_USB:USB_C_Receptacle_GCT_USB4110</field>
+        <field name="Datasheet">https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8589836178129661952</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector" part="USB_C_Receptacle_USB2.0_16P" description="USB 2.0-only 16P Type-C Receptacle connector"/>
+      <property name="Part Number" value="TYPE-C 16P QTWT"/>
+      <property name="Manufacturer" value="SHOU HAN"/>
+      <property name="Sheetname" value="borealis-A1"/>
+      <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
+      <property name="ki_keywords" value="usb universal serial bus type-C USB2.0"/>
+      <property name="ki_fp_filters" value="USB*C*Receptacle*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e04d692d-f8bf-49b3-874f-a08b5632fcc9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="S1"/>
+            <pin num="A1"/>
+            <pin num="A12"/>
+            <pin num="B1"/>
+            <pin num="B12"/>
+            <pin num="A4"/>
+            <pin num="A9"/>
+            <pin num="B4"/>
+            <pin num="B9"/>
+            <pin num="A5"/>
+            <pin num="B5"/>
+            <pin num="A7"/>
+            <pin num="B7"/>
+            <pin num="A6"/>
+            <pin num="B6"/>
+            <pin num="A8"/>
+            <pin num="B8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="L1">
+      <value>12uH</value>
+      <footprint>Inductor_SMD:L_Sunlord_SWPA4018S</footprint>
+      <fields>
+        <field name="Part Number">AMWPH4018S120MT</field>
+        <field name="Manufacturer">Sunlord</field>
+        <field name="Footprint">Inductor_SMD:L_Sunlord_SWPA4018S</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="L" description="Inductor"/>
+      <property name="Part Number" value="AMWPH4018S120MT"/>
+      <property name="Manufacturer" value="Sunlord"/>
+      <property name="Sheetname" value="borealis-A1"/>
+      <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
+      <property name="ki_keywords" value="inductor choke coil reactor magnetic"/>
+      <property name="ki_fp_filters" value="Choke_* *Coil* Inductor_* L_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>75ae580a-2d49-4f4f-a4d2-cd5d86f16b32</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MK1">
+      <value>SPH0645LM4H</value>
+      <footprint>Sensor_Audio:Knowles_SPH0645LM4H-6_3.5x2.65mm</footprint>
+      <datasheet>https://www.knowles.com/docs/default-source/default-document-library/sph0645lm4h-1-datasheet.pdf</datasheet>
+      <description>Knowles MEMS Microphone, 24-bit I2S, 65 dBA SNR, LGA-6</description>
+      <fields>
+        <field name="Part Number">SPH0645LM4H-1-8</field>
+        <field name="Manufacturer">Knowles</field>
+        <field name="Footprint">Sensor_Audio:Knowles_SPH0645LM4H-6_3.5x2.65mm</field>
+        <field name="Datasheet">https://www.knowles.com/docs/default-source/default-document-library/sph0645lm4h-1-datasheet.pdf</field>
+        <field name="Description">Knowles MEMS Microphone, 24-bit I2S, 65 dBA SNR, LGA-6</field>
+      </fields>
+      <libsource lib="Sensor_Audio" part="SPH0645LM4H" description="Knowles MEMS Microphone, 24-bit I2S, 65 dBA SNR, LGA-6"/>
+      <property name="Part Number" value="SPH0645LM4H-1-8"/>
+      <property name="Manufacturer" value="Knowles"/>
+      <property name="Sheetname" value="borealis-A1"/>
+      <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
+      <property name="ki_keywords" value="microphone MEMS I2S 24bit Knowles SPH0645LM4H Crawford"/>
+      <property name="ki_fp_filters" value="Knowles*SPH0645LM4H*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>72024540-87c8-4c1f-976e-105a7b69c7ab</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="5"/>
+            <pin num="3"/>
+            <pin num="1"/>
+            <pin num="4"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q1">
+      <value>Q_NMOS_GSD</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Part Number">BSS138 </field>
+        <field name="Manufacturer">onsemi</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="Q_NMOS_GSD" description="N-MOSFET transistor, gate/source/drain"/>
+      <property name="Part Number" value="BSS138 "/>
+      <property name="Manufacturer" value="onsemi"/>
+      <property name="Sheetname" value="borealis-A1"/>
+      <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
+      <property name="ki_keywords" value="transistor NMOS N-MOS N-MOSFET"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8f77525a-fdb2-4b1a-a03c-be1413256539</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q2">
+      <value>Q_NMOS_GSD</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Part Number">BSS138 </field>
+        <field name="Manufacturer">onsemi</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="Q_NMOS_GSD" description="N-MOSFET transistor, gate/source/drain"/>
+      <property name="Part Number" value="BSS138 "/>
+      <property name="Manufacturer" value="onsemi"/>
+      <property name="Sheetname" value="borealis-A1"/>
+      <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
+      <property name="ki_keywords" value="transistor NMOS N-MOS N-MOSFET"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9a49254a-759f-4aec-a103-d3be7fbffd18</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q5">
+      <value>Q_PMOS_GSD</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-3</footprint>
+      <datasheet>https://www.aosmd.com/res/datasheets/AO3407A.pdf</datasheet>
+      <fields>
+        <field name="Part Number">AO3407A</field>
+        <field name="Manufacturer">Alpha &amp; Omega Semiconductor Inc.</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-3</field>
+        <field name="Datasheet">https://www.aosmd.com/res/datasheets/AO3407A.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="Q_PMOS_GSD" description="P-MOSFET transistor, gate/source/drain"/>
+      <property name="Part Number" value="AO3407A"/>
+      <property name="Manufacturer" value="Alpha &amp; Omega Semiconductor Inc."/>
+      <property name="Sheetname" value="borealis-A1"/>
+      <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
+      <property name="ki_keywords" value="transistor PMOS P-MOS P-MOSFET"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b99d9ed4-cdf6-4112-862c-383bef913002</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>10K</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Part Number">RC0603FR-0710KL</field>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Part Number" value="RC0603FR-0710KL"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Sheetname" value="borealis-A1"/>
+      <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>118f10d3-e034-40ed-ba28-82e0e4d08bf8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>5.1K</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Part Number">RC0603FR-075K1L</field>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Part Number" value="RC0603FR-075K1L"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Sheetname" value="borealis-A1"/>
+      <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f3731f43-e4c2-4016-82a3-14cac1d539b8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>10K</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Part Number">RC0603FR-0710KL</field>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Part Number" value="RC0603FR-0710KL"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Sheetname" value="borealis-A1"/>
+      <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>269f3845-9fb3-4462-bfa2-e64306215f88</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>10K</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Part Number">RC0603FR-0710KL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Part Number" value="RC0603FR-0710KL"/>
+      <property name="Sheetname" value="borealis-A1"/>
+      <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>092bc6eb-b826-4832-9fb9-da33a80c77f6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R7">
+      <value>10K</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Part Number">RC0603FR-0710KL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Part Number" value="RC0603FR-0710KL"/>
+      <property name="Sheetname" value="borealis-A1"/>
+      <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a3b02bac-50ee-4be6-85e5-4cc37719d314</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R8">
+      <value>10K</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Part Number">RC0603FR-0710KL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Part Number" value="RC0603FR-0710KL"/>
+      <property name="Sheetname" value="borealis-A1"/>
+      <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>57529169-169b-4be7-a864-643037a57d5f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R9">
+      <value>10K</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Part Number">RC0603FR-0710KL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Part Number" value="RC0603FR-0710KL"/>
+      <property name="Sheetname" value="borealis-A1"/>
+      <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>347093a6-612b-4cf7-bc23-59b291ebac5a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R10">
+      <value>5.1K</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Part Number">RC0603FR-075K1L</field>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Part Number" value="RC0603FR-075K1L"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Sheetname" value="borealis-A1"/>
+      <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dc9653ad-f174-4a80-8e58-57c408b14d32</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R12">
+      <value>5.1K</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Part Number">RC0603FR-075K1L</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Part Number" value="RC0603FR-075K1L"/>
+      <property name="Sheetname" value="borealis-A1"/>
+      <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c07c29de-b6b1-4e18-97d4-341cea5d0864</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R13">
+      <value>5.1K</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Part Number">RC0603FR-075K1L</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Part Number" value="RC0603FR-075K1L"/>
+      <property name="Sheetname" value="borealis-A1"/>
+      <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5a65dea1-d9fa-4768-8d64-7bae4a73c393</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R14">
+      <value>51R</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Part Number">RC0603FR-0751R1L</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Part Number" value="RC0603FR-0751R1L"/>
+      <property name="Sheetname" value="borealis-A1"/>
+      <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>60bc8282-4fec-4a6d-8741-e24b35f0b9eb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R15">
+      <value>51R</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Part Number">RC0603FR-0751R1L</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Part Number" value="RC0603FR-0751R1L"/>
+      <property name="Sheetname" value="borealis-A1"/>
+      <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>557f8e41-676d-4a2a-bcd5-4fafc56b27aa</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R16">
+      <value>200R</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Part Number">RC0603JR-07200RL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Part Number" value="RC0603JR-07200RL"/>
+      <property name="Sheetname" value="borealis-A1"/>
+      <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e5fd456c-6c4e-4f16-b272-b0f3763768d3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R17">
+      <value>5.1K</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Part Number">RC0603FR-075K1L</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Part Number" value="RC0603FR-075K1L"/>
+      <property name="Sheetname" value="borealis-A1"/>
+      <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9dcd256f-0133-4ee6-9530-1c0b4a251bbe</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R18">
+      <value>10K</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Part Number">RC0603FR-0710KL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Part Number" value="RC0603FR-0710KL"/>
+      <property name="Sheetname" value="borealis-A1"/>
+      <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>eff6c92f-6a73-4272-9237-8ae7c452aa00</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R19">
+      <value>10K</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Part Number">RC0603FR-0710KL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Part Number" value="RC0603FR-0710KL"/>
+      <property name="Sheetname" value="borealis-A1"/>
+      <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>106cae88-9194-4216-be9a-8dc56b34fc99</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R20">
+      <value>5.1K</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Part Number">RC0603FR-075K1L</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Part Number" value="RC0603FR-075K1L"/>
+      <property name="Sheetname" value="borealis-A1"/>
+      <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3710c741-ad07-482a-a6a3-93745f5c40d7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R21">
+      <value>5.1K</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Part Number">RC0603FR-075K1L</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Part Number" value="RC0603FR-075K1L"/>
+      <property name="Sheetname" value="borealis-A1"/>
+      <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>434a6bdb-73f0-4a2b-9ce6-70b8c1d0b80f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R22">
+      <value>51R</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Part Number">RC0603FR-0751R1L</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Part Number" value="RC0603FR-0751R1L"/>
+      <property name="Sheetname" value="borealis-A1"/>
+      <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>05b93fdf-92aa-40be-b75b-176f3bfaae0e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R23">
+      <value>5.1K</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Part Number">RC0603FR-075K1L</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Part Number" value="RC0603FR-075K1L"/>
+      <property name="Sheetname" value="borealis-A1"/>
+      <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5936e11a-5987-40f2-8bda-ab0d297179c9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW2">
+      <value>SW_Push</value>
+      <footprint>Button_Switch_SMD:SW_SPST_B3U-1000P</footprint>
+      <fields>
+        <field name="Part Number">B3U-1000P</field>
+        <field name="Manufacturer">Omron Electronics</field>
+        <field name="Footprint">Button_Switch_SMD:SW_SPST_B3U-1000P</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Switch" part="SW_Push" description="Push button switch, generic, two pins"/>
+      <property name="Part Number" value="B3U-1000P"/>
+      <property name="Manufacturer" value="Omron Electronics"/>
+      <property name="Sheetname" value="borealis-A1"/>
+      <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
+      <property name="ki_keywords" value="switch normally-open pushbutton push-button"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>554f053a-8e90-46b0-b531-399673397182</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW3">
+      <value>SW_Push</value>
+      <footprint>Button_Switch_SMD:SW_SPST_B3U-1000P</footprint>
+      <fields>
+        <field name="Part Number">B3U-1000P</field>
+        <field name="Manufacturer">Omron Electronics</field>
+        <field name="Footprint">Button_Switch_SMD:SW_SPST_B3U-1000P</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Switch" part="SW_Push" description="Push button switch, generic, two pins"/>
+      <property name="Part Number" value="B3U-1000P"/>
+      <property name="Manufacturer" value="Omron Electronics"/>
+      <property name="Sheetname" value="borealis-A1"/>
+      <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
+      <property name="ki_keywords" value="switch normally-open pushbutton push-button"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5a1c19cc-af4d-4bec-89dc-19e3015acd48</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>TPS560430X3F</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-6</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/tps560430.pdf</datasheet>
+      <fields>
+        <field name="Part Number">TPS560430X3F</field>
+        <field name="Manufacturer">Texas Instruments</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps560430.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="borealis" part="TPS560430X3F" description="4.5-V to 36-V, 3-A synchronous buck converter with 40-µA IQ, SOT-23-6"/>
+      <property name="Part Number" value="TPS560430X3F"/>
+      <property name="Manufacturer" value="Texas Instruments"/>
+      <property name="Sheetname" value="borealis-A1"/>
+      <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
+      <property name="ki_keywords" value="switching buck converter power-supply voltage regulator"/>
+      <property name="ki_fp_filters" value="SOT?23*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>226adbe2-fe93-4c99-aa61-d203048c77c0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="5"/>
+            <pin num="4"/>
+            <pin num="2"/>
+            <pin num="1"/>
+            <pin num="6"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>ESP32-C3-WROOM-02-N4</value>
+      <footprint>borealis:MODULE_ESP32-C3-WROOM-02-H4</footprint>
+      <fields>
+        <field name="Part Number">ESP32-C3-WROOM-02-N4</field>
+        <field name="Manufacturer">Espressif Systems</field>
+        <field name="Footprint">borealis:MODULE_ESP32-C3-WROOM-02-H4</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="borealis" part="ESP32-C3-WROOM-02-N4" description="WiFi Modules (802.11) (Engineering Samples) SMD module, ESP32-C3, 4MB SPI flash, PCB antenna, -40 C +85 C"/>
+      <property name="Part Number" value="ESP32-C3-WROOM-02-N4"/>
+      <property name="Manufacturer" value="Espressif Systems"/>
+      <property name="Sheetname" value="borealis-A1"/>
+      <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2e6b49df-301d-4ee8-8482-b23284cd0c04</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="18"/>
+            <pin num="17"/>
+            <pin num="16"/>
+            <pin num="15"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="12"/>
+            <pin num="11"/>
+            <pin num="1"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="10"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="9"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="22"/>
+            <pin num="23"/>
+            <pin num="24"/>
+            <pin num="25"/>
+            <pin num="26"/>
+            <pin num="27"/>
+            <pin num="28"/>
+            <pin num="29"/>
+            <pin num="30"/>
+            <pin num="31"/>
+            <pin num="32"/>
+            <pin num="33"/>
+            <pin num="34"/>
+            <pin num="35"/>
+            <pin num="36"/>
+            <pin num="37"/>
+            <pin num="38"/>
+            <pin num="39"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U3">
+      <value>VEML7700-TR</value>
+      <footprint>borealis:XDCR_VEML7700-TR</footprint>
+      <description>Optical Sensor Ambient 545nm I2C 4-SMD, J-Lead</description>
+      <fields>
+        <field name="Part Number">VEML7700-TR</field>
+        <field name="Manufacturer">Vishay Intertech</field>
+        <field name="Footprint">borealis:XDCR_VEML7700-TR</field>
+        <field name="Datasheet"/>
+        <field name="Description">Optical Sensor Ambient 545nm I2C 4-SMD, J-Lead</field>
+      </fields>
+      <libsource lib="borealis" part="VEML7700-TR" description="Optical Sensor Ambient 545nm I2C 4-SMD, J-Lead"/>
+      <property name="Part Number" value="VEML7700-TR"/>
+      <property name="Manufacturer" value="Vishay Intertech"/>
+      <property name="Sheetname" value="borealis-A1"/>
+      <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>54e0ba8d-3aa1-4a97-bb9e-14ae7525f147</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="4"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U4">
+      <value>CH224K</value>
+      <footprint>borealis:ESSOP-10-1EP_3.9x5mm_P1.00mm_EP2.3x3.2mm</footprint>
+      <datasheet>https://www.laskakit.cz/user/related_files/ch224ds1.pdf</datasheet>
+      <fields>
+        <field name="Part Number">CH224K</field>
+        <field name="Manufacturer">WCH</field>
+        <field name="Footprint">borealis:ESSOP-10-1EP_3.9x5mm_P1.00mm_EP2.3x3.2mm</field>
+        <field name="Datasheet">https://www.laskakit.cz/user/related_files/ch224ds1.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="borealis" part="CH224K" description=""/>
+      <property name="Part Number" value="CH224K"/>
+      <property name="Manufacturer" value="WCH"/>
+      <property name="Sheetname" value="borealis-A1"/>
+      <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
+      <property name="ki_fp_filters" value="SOT?23*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f0bfbc03-d3a4-4604-97bd-26bdcc8888a8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="8"/>
+            <pin num="7"/>
+            <pin num="6"/>
+            <pin num="5"/>
+            <pin num="4"/>
+            <pin num="0"/>
+            <pin num="10"/>
+            <pin num="9"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Connector" part="TestPoint">
+      <description>test point</description>
+      <footprints>
+        <fp>Pin*</fp>
+        <fp>Test*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">TestPoint</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector" part="USB_C_Receptacle_USB2.0_16P">
+      <description>USB 2.0-only 16P Type-C Receptacle connector</description>
+      <docs>https://www.usb.org/sites/default/files/documents/usb_type-c.zip</docs>
+      <footprints>
+        <fp>USB*C*Receptacle*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">USB_C_Receptacle_USB2.0_16P</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">https://www.usb.org/sites/default/files/documents/usb_type-c.zip</field>
+        <field name="Description">USB 2.0-only 16P Type-C Receptacle connector</field>
+      </fields>
+      <pins>
+        <pin num="A1" name="GND" type="passive"/>
+        <pin num="A4" name="VBUS" type="passive"/>
+        <pin num="A5" name="CC1" type="bidirectional"/>
+        <pin num="A6" name="D+" type="bidirectional"/>
+        <pin num="A7" name="D-" type="bidirectional"/>
+        <pin num="A8" name="SBU1" type="bidirectional"/>
+        <pin num="A9" name="VBUS" type="passive"/>
+        <pin num="A12" name="GND" type="passive"/>
+        <pin num="B1" name="GND" type="passive"/>
+        <pin num="B4" name="VBUS" type="passive"/>
+        <pin num="B5" name="CC2" type="bidirectional"/>
+        <pin num="B6" name="D+" type="bidirectional"/>
+        <pin num="B7" name="D-" type="bidirectional"/>
+        <pin num="B8" name="SBU2" type="bidirectional"/>
+        <pin num="B9" name="VBUS" type="passive"/>
+        <pin num="B12" name="GND" type="passive"/>
+        <pin num="S1" name="SHIELD" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="C">
+      <description>Unpolarized capacitor</description>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="D_Schottky">
+      <description>Schottky diode</description>
+      <footprints>
+        <fp>TO-???*</fp>
+        <fp>*_Diode_*</fp>
+        <fp>*SingleDiode*</fp>
+        <fp>D_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D_Schottky</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Schottky diode</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="L">
+      <description>Inductor</description>
+      <footprints>
+        <fp>Choke_*</fp>
+        <fp>*Coil*</fp>
+        <fp>Inductor_*</fp>
+        <fp>L_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">L</field>
+        <field name="Value">L</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Inductor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="LED">
+      <description>Light emitting diode</description>
+      <footprints>
+        <fp>LED*</fp>
+        <fp>LED_SMD:*</fp>
+        <fp>LED_THT:*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">LED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Light emitting diode</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="Q_NMOS_GSD">
+      <description>N-MOSFET transistor, gate/source/drain</description>
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">Q_NMOS_GSD</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">N-MOSFET transistor, gate/source/drain</field>
+      </fields>
+      <pins>
+        <pin num="1" name="G" type="input"/>
+        <pin num="2" name="S" type="passive"/>
+        <pin num="3" name="D" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="Q_PMOS_GSD">
+      <description>P-MOSFET transistor, gate/source/drain</description>
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">Q_PMOS_GSD</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">P-MOSFET transistor, gate/source/drain</field>
+      </fields>
+      <pins>
+        <pin num="1" name="G" type="input"/>
+        <pin num="2" name="S" type="passive"/>
+        <pin num="3" name="D" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="R">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Sensor_Audio" part="SPH0645LM4H">
+      <description>Knowles MEMS Microphone, 24-bit I2S, 65 dBA SNR, LGA-6</description>
+      <docs>https://www.knowles.com/docs/default-source/default-document-library/sph0645lm4h-1-datasheet.pdf</docs>
+      <footprints>
+        <fp>Knowles*SPH0645LM4H*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">MK</field>
+        <field name="Value">SPH0645LM4H</field>
+        <field name="Footprint">Sensor_Audio:Knowles_SPH0645LM4H-6_3.5x2.65mm</field>
+        <field name="Datasheet">https://www.knowles.com/docs/default-source/default-document-library/sph0645lm4h-1-datasheet.pdf</field>
+        <field name="Description">Knowles MEMS Microphone, 24-bit I2S, 65 dBA SNR, LGA-6</field>
+      </fields>
+      <pins>
+        <pin num="1" name="WS" type="input"/>
+        <pin num="2" name="SEL" type="input"/>
+        <pin num="3" name="GND" type="power_in"/>
+        <pin num="4" name="BCLK" type="input"/>
+        <pin num="5" name="VDD" type="power_in"/>
+        <pin num="6" name="DATA" type="output"/>
+      </pins>
+    </libpart>
+    <libpart lib="Switch" part="SW_Push">
+      <description>Push button switch, generic, two pins</description>
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value">SW_Push</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Push button switch, generic, two pins</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="borealis" part="CH224K">
+      <docs>https://www.laskakit.cz/user/related_files/ch224ds1.pdf</docs>
+      <footprints>
+        <fp>SOT?23*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">CH224K</field>
+        <field name="Footprint">borealis:ESSOP-10-1EP_3.9x5mm_P1.00mm_EP2.3x3.2mm</field>
+        <field name="Datasheet">https://www.laskakit.cz/user/related_files/ch224ds1.pdf</field>
+        <field name="Description"/>
+        <field name="Part Number">CH224K</field>
+        <field name="Manufacturer">WCH</field>
+      </fields>
+      <pins>
+        <pin num="0" name="GND" type="power_in"/>
+        <pin num="1" name="VDD" type="power_in"/>
+        <pin num="2" name="CFG2" type="input"/>
+        <pin num="3" name="CFG3" type="input"/>
+        <pin num="4" name="D+" type="bidirectional"/>
+        <pin num="5" name="D-" type="bidirectional"/>
+        <pin num="6" name="CC2" type="bidirectional"/>
+        <pin num="7" name="CC1" type="bidirectional"/>
+        <pin num="8" name="VBUS" type="input"/>
+        <pin num="9" name="CFG1" type="input"/>
+        <pin num="10" name="PG" type="open_collector"/>
+      </pins>
+    </libpart>
+    <libpart lib="borealis" part="CONN_NANOLEAF">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value"/>
+        <field name="Footprint">borealis:CONN_NANOLEAF</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="24V" type="power_out"/>
+        <pin num="2" name="GND" type="power_out"/>
+        <pin num="3" name="EDGE" type="output"/>
+        <pin num="4" name="~{COMM}" type="open_collector"/>
+      </pins>
+    </libpart>
+    <libpart lib="borealis" part="ESP32-C3-WROOM-02-N4">
+      <description>WiFi Modules (802.11) (Engineering Samples) SMD module, ESP32-C3, 4MB SPI flash, PCB antenna, -40 C +85 C</description>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">ESP32-C3-WROOM-02-N4</field>
+        <field name="Footprint">borealis:MODULE_ESP32-C3-WROOM-02-H4</field>
+        <field name="Datasheet"/>
+        <field name="Description">WiFi Modules (802.11) (Engineering Samples) SMD module, ESP32-C3, 4MB SPI flash, PCB antenna, -40 C +85 C</field>
+        <field name="MF">Espressif Systems</field>
+        <field name="PACKAGE">Package</field>
+        <field name="PRICE">None</field>
+        <field name="Package">Package</field>
+        <field name="Check_prices">https://www.snapeda.com/parts/ESP32-C3-WROOM-02-N4/Espressif+Systems/view-part/?ref=eda</field>
+        <field name="Price">None</field>
+        <field name="SnapEDA_Link">https://www.snapeda.com/parts/ESP32-C3-WROOM-02-N4/Espressif+Systems/view-part/?ref=snap</field>
+        <field name="MP">ESP32-C3-WROOM-02-N4</field>
+        <field name="Availability">In Stock</field>
+        <field name="AVAILABILITY">In Stock</field>
+        <field name="PURCHASE-URL">https://pricing.snapeda.com/search/part/ESP32-C3-WROOM-02-H4/?ref=eda</field>
+      </fields>
+      <pins>
+        <pin num="1" name="3V3" type="power_in"/>
+        <pin num="2" name="EN" type="input"/>
+        <pin num="3" name="IO4" type="bidirectional"/>
+        <pin num="4" name="IO5" type="bidirectional"/>
+        <pin num="5" name="IO6" type="bidirectional"/>
+        <pin num="6" name="IO7" type="bidirectional"/>
+        <pin num="7" name="IO8" type="bidirectional"/>
+        <pin num="8" name="IO9" type="bidirectional"/>
+        <pin num="9" name="GND" type="power_in"/>
+        <pin num="10" name="IO10" type="bidirectional"/>
+        <pin num="11" name="RXD" type="bidirectional"/>
+        <pin num="12" name="TXD" type="bidirectional"/>
+        <pin num="13" name="IO18" type="bidirectional"/>
+        <pin num="14" name="IO19" type="bidirectional"/>
+        <pin num="15" name="IO3" type="bidirectional"/>
+        <pin num="16" name="IO2" type="bidirectional"/>
+        <pin num="17" name="IO1" type="bidirectional"/>
+        <pin num="18" name="IO0" type="bidirectional"/>
+        <pin num="19" name="GND__1" type="power_in"/>
+        <pin num="20" name="GND__2" type="power_in"/>
+        <pin num="21" name="GND__3" type="power_in"/>
+        <pin num="22" name="GND__4" type="power_in"/>
+        <pin num="23" name="GND__5" type="power_in"/>
+        <pin num="24" name="GND__6" type="power_in"/>
+        <pin num="25" name="GND__7" type="power_in"/>
+        <pin num="26" name="GND__8" type="power_in"/>
+        <pin num="27" name="GND__9" type="power_in"/>
+        <pin num="28" name="GND__10" type="power_in"/>
+        <pin num="29" name="GND__11" type="power_in"/>
+        <pin num="30" name="GND__12" type="power_in"/>
+        <pin num="31" name="GND__13" type="power_in"/>
+        <pin num="32" name="GND__14" type="power_in"/>
+        <pin num="33" name="GND__15" type="power_in"/>
+        <pin num="34" name="GND__16" type="power_in"/>
+        <pin num="35" name="GND__17" type="power_in"/>
+        <pin num="36" name="GND__18" type="power_in"/>
+        <pin num="37" name="GND__19" type="power_in"/>
+        <pin num="38" name="GND__20" type="power_in"/>
+        <pin num="39" name="GND__21" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="borealis" part="TPS560430X3F">
+      <description>4.5-V to 36-V, 3-A synchronous buck converter with 40-µA IQ, SOT-23-6</description>
+      <docs>https://www.ti.com/lit/ds/symlink/tps560430.pdf</docs>
+      <footprints>
+        <fp>SOT?23*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TPS560430X3F</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps560430.pdf</field>
+        <field name="Description">4.5-V to 36-V, 3-A synchronous buck converter with 40-µA IQ, SOT-23-6</field>
+      </fields>
+      <pins>
+        <pin num="1" name="CB" type="passive"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="FB" type="input"/>
+        <pin num="4" name="EN" type="input"/>
+        <pin num="5" name="VIN" type="power_in"/>
+        <pin num="6" name="SW" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="borealis" part="VEML7700-TR">
+      <description>Optical Sensor Ambient 545nm I2C 4-SMD, J-Lead</description>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">VEML7700-TR</field>
+        <field name="Footprint">borealis:XDCR_VEML7700-TR</field>
+        <field name="Datasheet"/>
+        <field name="Description">Optical Sensor Ambient 545nm I2C 4-SMD, J-Lead</field>
+        <field name="Part Number">VEML7700-TR</field>
+        <field name="Manufacturer">Vishay Intertech</field>
+      </fields>
+      <pins>
+        <pin num="1" name="SCL" type="input"/>
+        <pin num="2" name="VDD" type="power_in"/>
+        <pin num="3" name="GND" type="power_in"/>
+        <pin num="4" name="SDA" type="bidirectional"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Connector">
+      <uri>${KICAD10_SYMBOL_DIR}/Connector.kicad_sym</uri>
+    </library>
+    <library logical="Device">
+      <uri>${KICAD10_SYMBOL_DIR}/Device.kicad_sym</uri>
+    </library>
+    <library logical="Sensor_Audio">
+      <uri>${KICAD10_SYMBOL_DIR}/Sensor_Audio.kicad_sym</uri>
+    </library>
+    <library logical="Switch">
+      <uri>${KICAD10_SYMBOL_DIR}/Switch.kicad_sym</uri>
+    </library>
+    <library logical="borealis">
+      <uri>${KIPRJMOD}/borealis.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="+3.3V" class="Default">
+      <node ref="C10" pin="1" pintype="passive"/>
+      <node ref="C11" pin="1" pintype="passive"/>
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="L1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="Q1" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="R15" pin="1" pintype="passive"/>
+      <node ref="R21" pin="1" pintype="passive"/>
+      <node ref="R22" pin="1" pintype="passive"/>
+      <node ref="R23" pin="1" pintype="passive"/>
+      <node ref="R6" pin="2" pintype="passive"/>
+      <node ref="R7" pin="1" pintype="passive"/>
+      <node ref="R8" pin="1" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="FB_3" pintype="input"/>
+      <node ref="U2" pin="1" pinfunction="3V3_1" pintype="power_in"/>
+      <node ref="U4" pin="1" pinfunction="VDD_1" pintype="power_in"/>
+    </net>
+    <net code="2" name="+20V" class="Default">
+      <node ref="Q5" pin="3" pinfunction="D_3" pintype="passive"/>
+      <node ref="R10" pin="2" pintype="passive"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+    </net>
+    <net code="3" name="GND" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C10" pin="2" pintype="passive"/>
+      <node ref="C11" pin="2" pintype="passive"/>
+      <node ref="C12" pin="1" pintype="passive"/>
+      <node ref="C13" pin="1" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="C8" pin="2" pintype="passive"/>
+      <node ref="C9" pin="1" pintype="passive"/>
+      <node ref="D1" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="J2" pin="A1" pinfunction="GND_A1" pintype="passive"/>
+      <node ref="J2" pin="A12" pinfunction="GND_A12" pintype="passive"/>
+      <node ref="J2" pin="B1" pinfunction="GND_B1" pintype="passive"/>
+      <node ref="J2" pin="B12" pinfunction="GND_B12" pintype="passive"/>
+      <node ref="J2" pin="S1" pinfunction="SHIELD_S1" pintype="passive"/>
+      <node ref="J3" pin="A1" pinfunction="GND_A1" pintype="passive"/>
+      <node ref="J3" pin="A12" pinfunction="GND_A12" pintype="passive"/>
+      <node ref="J3" pin="B1" pinfunction="GND_B1" pintype="passive"/>
+      <node ref="J3" pin="B12" pinfunction="GND_B12" pintype="passive"/>
+      <node ref="J3" pin="S1" pinfunction="SHIELD_S1" pintype="passive"/>
+      <node ref="MK1" pin="2" pinfunction="SEL_2" pintype="input"/>
+      <node ref="MK1" pin="3" pinfunction="GND_3" pintype="power_in"/>
+      <node ref="Q2" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="R12" pin="2" pintype="passive"/>
+      <node ref="R13" pin="2" pintype="passive"/>
+      <node ref="R17" pin="2" pintype="passive"/>
+      <node ref="R20" pin="2" pintype="passive"/>
+      <node ref="R9" pin="1" pintype="passive"/>
+      <node ref="SW2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="SW3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U2" pin="19" pinfunction="GND__1_19" pintype="power_in"/>
+      <node ref="U2" pin="20" pinfunction="GND__2_20" pintype="power_in"/>
+      <node ref="U2" pin="21" pinfunction="GND__3_21" pintype="power_in"/>
+      <node ref="U2" pin="22" pinfunction="GND__4_22" pintype="power_in"/>
+      <node ref="U2" pin="23" pinfunction="GND__5_23" pintype="power_in"/>
+      <node ref="U2" pin="24" pinfunction="GND__6_24" pintype="power_in"/>
+      <node ref="U2" pin="25" pinfunction="GND__7_25" pintype="power_in"/>
+      <node ref="U2" pin="26" pinfunction="GND__8_26" pintype="power_in"/>
+      <node ref="U2" pin="27" pinfunction="GND__9_27" pintype="power_in"/>
+      <node ref="U2" pin="28" pinfunction="GND__10_28" pintype="power_in"/>
+      <node ref="U2" pin="29" pinfunction="GND__11_29" pintype="power_in"/>
+      <node ref="U2" pin="30" pinfunction="GND__12_30" pintype="power_in"/>
+      <node ref="U2" pin="31" pinfunction="GND__13_31" pintype="power_in"/>
+      <node ref="U2" pin="32" pinfunction="GND__14_32" pintype="power_in"/>
+      <node ref="U2" pin="33" pinfunction="GND__15_33" pintype="power_in"/>
+      <node ref="U2" pin="34" pinfunction="GND__16_34" pintype="power_in"/>
+      <node ref="U2" pin="35" pinfunction="GND__17_35" pintype="power_in"/>
+      <node ref="U2" pin="36" pinfunction="GND__18_36" pintype="power_in"/>
+      <node ref="U2" pin="37" pinfunction="GND__19_37" pintype="power_in"/>
+      <node ref="U2" pin="38" pinfunction="GND__20_38" pintype="power_in"/>
+      <node ref="U2" pin="39" pinfunction="GND__21_39" pintype="power_in"/>
+      <node ref="U2" pin="9" pinfunction="GND_9" pintype="power_in"/>
+      <node ref="U3" pin="3" pinfunction="GND_3" pintype="power_in"/>
+      <node ref="U4" pin="0" pinfunction="GND_0" pintype="power_in"/>
+    </net>
+    <net code="4" name="I2C_SCL" class="Default">
+      <node ref="R21" pin="2" pintype="passive"/>
+      <node ref="U2" pin="18" pinfunction="IO0_18" pintype="bidirectional"/>
+      <node ref="U3" pin="1" pinfunction="SCL_1" pintype="input"/>
+    </net>
+    <net code="5" name="I2C_SDA" class="Default">
+      <node ref="R23" pin="2" pintype="passive"/>
+      <node ref="U2" pin="17" pinfunction="IO1_17" pintype="bidirectional"/>
+      <node ref="U3" pin="4" pinfunction="SDA_4" pintype="bidirectional"/>
+    </net>
+    <net code="6" name="I2S_CLK" class="Default">
+      <node ref="MK1" pin="4" pinfunction="BCLK_4" pintype="input"/>
+      <node ref="U2" pin="11" pinfunction="RXD_11" pintype="bidirectional"/>
+    </net>
+    <net code="7" name="I2S_DATA" class="Default">
+      <node ref="R14" pin="2" pintype="passive"/>
+      <node ref="U2" pin="10" pinfunction="IO10_10" pintype="bidirectional"/>
+    </net>
+    <net code="8" name="I2S_WS" class="Default">
+      <node ref="MK1" pin="1" pinfunction="WS_1" pintype="input"/>
+      <node ref="U2" pin="12" pinfunction="TXD_12" pintype="bidirectional"/>
+    </net>
+    <net code="9" name="LEAF_EDGE" class="Default">
+      <node ref="U2" pin="5" pinfunction="IO6_5" pintype="bidirectional"/>
+    </net>
+    <net code="10" name="LEAF_RX" class="Default">
+      <node ref="Q1" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="U2" pin="4" pinfunction="IO5_4" pintype="bidirectional"/>
+    </net>
+    <net code="11" name="LEAF_TX" class="Default">
+      <node ref="R5" pin="1" pintype="passive"/>
+      <node ref="U2" pin="3" pinfunction="IO4_3" pintype="bidirectional"/>
+    </net>
+    <net code="12" name="LED_STAT" class="Default">
+      <node ref="R16" pin="1" pintype="passive"/>
+      <node ref="U2" pin="15" pinfunction="IO3_15" pintype="bidirectional"/>
+    </net>
+    <net code="13" name="Net-(D1-A)" class="Default">
+      <node ref="D1" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="R16" pin="2" pintype="passive"/>
+    </net>
+    <net code="14" name="Net-(D2-A)" class="Default">
+      <node ref="D2" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="J3" pin="A4" pinfunction="VBUS_A4" pintype="passive"/>
+      <node ref="J3" pin="A9" pinfunction="VBUS_A9" pintype="passive"/>
+      <node ref="J3" pin="B4" pinfunction="VBUS_B4" pintype="passive"/>
+      <node ref="J3" pin="B9" pinfunction="VBUS_B9" pintype="passive"/>
+    </net>
+    <net code="15" name="Net-(D4-A)" class="Default">
+      <node ref="D4" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="J2" pin="A4" pinfunction="VBUS_A4" pintype="passive"/>
+      <node ref="J2" pin="A9" pinfunction="VBUS_A9" pintype="passive"/>
+      <node ref="J2" pin="B4" pinfunction="VBUS_B4" pintype="passive"/>
+      <node ref="J2" pin="B9" pinfunction="VBUS_B9" pintype="passive"/>
+      <node ref="Q5" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="R18" pin="1" pintype="passive"/>
+    </net>
+    <net code="16" name="Net-(J2-CC1)" class="Default">
+      <node ref="J2" pin="A5" pinfunction="CC1_A5" pintype="bidirectional"/>
+      <node ref="R17" pin="1" pintype="passive"/>
+      <node ref="U4" pin="7" pinfunction="CC1_7" pintype="bidirectional"/>
+    </net>
+    <net code="17" name="Net-(J2-CC2)" class="Default">
+      <node ref="J2" pin="B5" pinfunction="CC2_B5" pintype="bidirectional"/>
+      <node ref="R20" pin="1" pintype="passive"/>
+      <node ref="U4" pin="6" pinfunction="CC2_6" pintype="bidirectional"/>
+    </net>
+    <net code="18" name="Net-(J3-CC1)" class="Default">
+      <node ref="J3" pin="A5" pinfunction="CC1_A5" pintype="bidirectional"/>
+      <node ref="R12" pin="1" pintype="passive"/>
+    </net>
+    <net code="19" name="Net-(J3-CC2)" class="Default">
+      <node ref="J3" pin="B5" pinfunction="CC2_B5" pintype="bidirectional"/>
+      <node ref="R13" pin="1" pintype="passive"/>
+    </net>
+    <net code="20" name="Net-(MK1-DATA)" class="Default">
+      <node ref="MK1" pin="6" pinfunction="DATA_6" pintype="output"/>
+      <node ref="R14" pin="1" pintype="passive"/>
+      <node ref="R9" pin="2" pintype="passive"/>
+    </net>
+    <net code="21" name="Net-(MK1-VDD)" class="Default">
+      <node ref="C12" pin="2" pintype="passive"/>
+      <node ref="C9" pin="2" pintype="passive"/>
+      <node ref="MK1" pin="5" pinfunction="VDD_5" pintype="power_in"/>
+      <node ref="R15" pin="2" pintype="passive"/>
+    </net>
+    <net code="22" name="Net-(Q2-G)" class="Default">
+      <node ref="Q2" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="R5" pin="2" pintype="passive"/>
+    </net>
+    <net code="23" name="Net-(Q5-G)" class="Default">
+      <node ref="Q5" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="R18" pin="2" pintype="passive"/>
+      <node ref="R19" pin="1" pintype="passive"/>
+    </net>
+    <net code="24" name="Net-(U1-CB)" class="Default">
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="CB_1" pintype="passive"/>
+    </net>
+    <net code="25" name="Net-(U1-SW)" class="Default">
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="L1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="6" pinfunction="SW_6" pintype="power_out"/>
+    </net>
+    <net code="26" name="Net-(U2-EN)" class="Default">
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="R6" pin="1" pintype="passive"/>
+      <node ref="SW2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U2" pin="2" pinfunction="EN_2" pintype="input"/>
+    </net>
+    <net code="27" name="Net-(U2-IO2)" class="Default">
+      <node ref="R7" pin="2" pintype="passive"/>
+      <node ref="U2" pin="16" pinfunction="IO2_16" pintype="bidirectional"/>
+    </net>
+    <net code="28" name="Net-(U2-IO8)" class="Default">
+      <node ref="R8" pin="2" pintype="passive"/>
+      <node ref="U2" pin="7" pinfunction="IO8_7" pintype="bidirectional"/>
+    </net>
+    <net code="29" name="Net-(U2-IO9)" class="Default">
+      <node ref="C8" pin="1" pintype="passive"/>
+      <node ref="SW3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="8" pinfunction="IO9_8" pintype="bidirectional"/>
+    </net>
+    <net code="30" name="Net-(U3-VDD)" class="Default">
+      <node ref="C13" pin="2" pintype="passive"/>
+      <node ref="R22" pin="2" pintype="passive"/>
+      <node ref="U3" pin="2" pinfunction="VDD_2" pintype="power_in"/>
+    </net>
+    <net code="31" name="Net-(U4-D+)" class="Default">
+      <node ref="U4" pin="4" pinfunction="D+_4" pintype="bidirectional"/>
+      <node ref="U4" pin="5" pinfunction="D-_5" pintype="bidirectional"/>
+    </net>
+    <net code="32" name="Net-(U4-PG)" class="Default">
+      <node ref="R19" pin="2" pintype="passive"/>
+      <node ref="U4" pin="10" pinfunction="PG_10" pintype="open_collector"/>
+    </net>
+    <net code="33" name="USB_DM" class="Default">
+      <node ref="J3" pin="A7" pinfunction="D-_A7" pintype="bidirectional"/>
+      <node ref="J3" pin="B7" pinfunction="D-_B7" pintype="bidirectional"/>
+      <node ref="U2" pin="13" pinfunction="IO18_13" pintype="bidirectional"/>
+    </net>
+    <net code="34" name="USB_DP" class="Default">
+      <node ref="J3" pin="A6" pinfunction="D+_A6" pintype="bidirectional"/>
+      <node ref="J3" pin="B6" pinfunction="D+_B6" pintype="bidirectional"/>
+      <node ref="U2" pin="14" pinfunction="IO19_14" pintype="bidirectional"/>
+    </net>
+    <net code="35" name="VBUS" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="D2" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D4" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="EN_4" pintype="input"/>
+      <node ref="U1" pin="5" pinfunction="VIN_5" pintype="power_in"/>
+    </net>
+    <net code="36" name="unconnected-(J2-D+-PadA6)" class="Default">
+      <node ref="J2" pin="A6" pinfunction="D+_A6" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="37" name="unconnected-(J2-D+-PadB6)" class="Default">
+      <node ref="J2" pin="B6" pinfunction="D+_B6" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="38" name="unconnected-(J2-D--PadA7)" class="Default">
+      <node ref="J2" pin="A7" pinfunction="D-_A7" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="39" name="unconnected-(J2-D--PadB7)" class="Default">
+      <node ref="J2" pin="B7" pinfunction="D-_B7" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="40" name="unconnected-(J2-SBU1-PadA8)" class="Default">
+      <node ref="J2" pin="A8" pinfunction="SBU1_A8" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="41" name="unconnected-(J2-SBU2-PadB8)" class="Default">
+      <node ref="J2" pin="B8" pinfunction="SBU2_B8" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="42" name="unconnected-(J3-SBU1-PadA8)" class="Default">
+      <node ref="J3" pin="A8" pinfunction="SBU1_A8" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="43" name="unconnected-(J3-SBU2-PadB8)" class="Default">
+      <node ref="J3" pin="B8" pinfunction="SBU2_B8" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="44" name="unconnected-(U2-IO7-Pad6)" class="Default">
+      <node ref="U2" pin="6" pinfunction="IO7_6" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="45" name="unconnected-(U4-CFG1-Pad9)" class="Default">
+      <node ref="U4" pin="9" pinfunction="CFG1_9" pintype="input+no_connect"/>
+    </net>
+    <net code="46" name="unconnected-(U4-CFG2-Pad2)" class="Default">
+      <node ref="U4" pin="2" pinfunction="CFG2_2" pintype="input+no_connect"/>
+    </net>
+    <net code="47" name="unconnected-(U4-CFG3-Pad3)" class="Default">
+      <node ref="U4" pin="3" pinfunction="CFG3_3" pintype="input+no_connect"/>
+    </net>
+    <net code="48" name="unconnected-(U4-VBUS-Pad8)" class="Default">
+      <node ref="U4" pin="8" pinfunction="VBUS_8" pintype="input+no_connect"/>
+    </net>
+    <net code="49" name="~{COMM}" class="Default">
+      <node ref="Q1" pin="3" pinfunction="D_3" pintype="passive"/>
+      <node ref="Q2" pin="3" pinfunction="D_3" pintype="passive"/>
+      <node ref="R10" pin="1" pintype="passive"/>
+      <node ref="R4" pin="1" pintype="passive"/>
+    </net>
+  </nets>
+</export>
