@@ -2423,7 +2423,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Sensor_Audio:SPH0645LM4H"
+		(symbol "Sensor_Audio:ICS-43434"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -2440,7 +2440,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "SPH0645LM4H"
+			(property "Value" "ICS-43434"
 				(at 1.27 6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2451,7 +2451,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Sensor_Audio:Knowles_SPH0645LM4H-6_3.5x2.65mm"
+			(property "Footprint" "Sensor_Audio:InvenSense_ICS-43434-6_3.5x2.65mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2462,7 +2462,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.knowles.com/docs/default-source/default-document-library/sph0645lm4h-1-datasheet.pdf"
+			(property "Datasheet" "https://www.invensense.com/wp-content/uploads/2016/02/DS-000069-ICS-43434-v1.2.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2473,7 +2473,7 @@
 					)
 				)
 			)
-			(property "Description" "Knowles MEMS Microphone, 24-bit I2S, 65 dBA SNR, LGA-6"
+			(property "Description" "TDK InvenSense MEMS Microphone, 24-bit I2S, 65 dBA SNR, LGA-6"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2484,7 +2484,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "microphone MEMS I2S 24bit Knowles SPH0645LM4H Crawford"
+			(property "ki_keywords" "microphone MEMS 24bit I2S ICS-43434 TDK InvenSense"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2495,7 +2495,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "Knowles*SPH0645LM4H*"
+			(property "ki_fp_filters" "InvenSense*ICS*43434*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2506,7 +2506,7 @@
 					)
 				)
 			)
-			(symbol "SPH0645LM4H_1_1"
+			(symbol "ICS-43434_1_1"
 				(rectangle
 					(start -7.62 5.08)
 					(end 7.62 -5.08)
@@ -2562,7 +2562,7 @@
 				(pin input line
 					(at -10.16 2.54 0)
 					(length 2.54)
-					(name "SEL"
+					(name "LR"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2598,7 +2598,7 @@
 				(pin input line
 					(at 10.16 0 180)
 					(length 2.54)
-					(name "BCLK"
+					(name "SCK"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2634,7 +2634,7 @@
 				(pin output line
 					(at 10.16 -2.54 180)
 					(length 2.54)
-					(name "DATA"
+					(name "SD"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4400,7 +4400,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "borealis:VEML7700-TR"
+		(symbol "borealis:VEML7700-TT"
 			(pin_names
 				(offset 1.016)
 			)
@@ -4420,7 +4420,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "VEML7700-TR"
+			(property "Value" "VEML7700-TT"
 				(at -7.62 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4431,7 +4431,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "borealis:XDCR_VEML7700-TR"
+			(property "Footprint" "borealis:XDCR_VEML7700-TT"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4454,7 +4454,7 @@
 					)
 				)
 			)
-			(property "Description" "Optical Sensor Ambient 545nm I2C 4-SMD, J-Lead"
+			(property "Description" "Optical Sensor Ambient 545nm I2C 4-SMD"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4466,7 +4466,7 @@
 					(justify bottom)
 				)
 			)
-			(property "Part Number" "VEML7700-TR"
+			(property "Part Number" "VEML7700-TT"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4489,7 +4489,7 @@
 					)
 				)
 			)
-			(symbol "VEML7700-TR_0_0"
+			(symbol "VEML7700-TT_0_0"
 				(rectangle
 					(start -7.62 10.16)
 					(end 7.62 -7.62)
@@ -5226,12 +5226,6 @@
 		(uuid "776f5f08-4829-44d1-8d9f-1f0c31b8beec")
 	)
 	(junction
-		(at 257.81 63.5)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7a7cef66-22af-4b77-a234-a060c538032d")
-	)
-	(junction
 		(at 40.64 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5254,6 +5248,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "85225fd2-f64f-4eae-abc8-0882f91c132f")
+	)
+	(junction
+		(at 260.35 63.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8561ae9e-5c0e-448a-b291-113c406a7036")
 	)
 	(junction
 		(at 264.16 41.91)
@@ -5308,12 +5308,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9fa8acdb-2d84-46ea-aa0a-496152f39fef")
-	)
-	(junction
-		(at 260.35 63.5)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a1b18a0d-26e2-448f-91d1-420294de3362")
 	)
 	(junction
 		(at 134.62 68.58)
@@ -5622,6 +5616,16 @@
 			(type default)
 		)
 		(uuid "1e294e65-2766-462c-9b70-2529105a259a")
+	)
+	(wire
+		(pts
+			(xy 257.81 63.5) (xy 260.35 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f7967ee-b081-4d52-a0fa-17f0d5252618")
 	)
 	(wire
 		(pts
@@ -6415,16 +6419,6 @@
 	)
 	(wire
 		(pts
-			(xy 255.27 63.5) (xy 257.81 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b38f7ffa-52d7-4548-b7a8-6392ab4b5094")
-	)
-	(wire
-		(pts
 			(xy 260.35 63.5) (xy 261.62 63.5)
 		)
 		(stroke
@@ -6442,16 +6436,6 @@
 			(type default)
 		)
 		(uuid "b4683d0e-8b08-45bc-a649-b4e3a6b291da")
-	)
-	(wire
-		(pts
-			(xy 257.81 63.5) (xy 260.35 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b5337178-e1c3-48fe-a77b-9cb6ee1a89e4")
 	)
 	(wire
 		(pts
@@ -9317,7 +9301,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "GCM1555C1H221JA16D"
+		(property "Manufacturer" "Murata Electronics"
 			(at 251.46 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -9964,7 +9948,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "41ee938b-5218-4b7e-8375-efce97d8ae78")
 		(property "Reference" "C8"
@@ -10730,7 +10714,7 @@
 		)
 	)
 	(symbol
-		(lib_id "borealis:VEML7700-TR")
+		(lib_id "borealis:VEML7700-TT")
 		(at 200.66 62.23 0)
 		(unit 1)
 		(body_style 1)
@@ -10751,7 +10735,7 @@
 				)
 			)
 		)
-		(property "Value" "VEML7700-TR"
+		(property "Value" "VEML7700-TT"
 			(at 200.66 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10761,7 +10745,7 @@
 				)
 			)
 		)
-		(property "Footprint" "borealis:XDCR_VEML7700-TR"
+		(property "Footprint" "borealis:XDCR_VEML7700-TT"
 			(at 200.66 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -10784,7 +10768,7 @@
 				)
 			)
 		)
-		(property "Description" "Optical Sensor Ambient 545nm I2C 4-SMD, J-Lead"
+		(property "Description" "Optical Sensor Ambient 545nm I2C 4-SMD"
 			(at 200.66 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -10796,7 +10780,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Part Number" "VEML7700-TR"
+		(property "Part Number" "VEML7700-TT"
 			(at 200.66 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -12490,121 +12474,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Sensor_Audio:SPH0645LM4H")
-		(at 247.65 60.96 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "72024540-87c8-4c1f-976e-105a7b69c7ab")
-		(property "Reference" "MK1"
-			(at 239.776 54.61 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SPH0645LM4H"
-			(at 248.158 54.61 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Sensor_Audio:Knowles_SPH0645LM4H-6_3.5x2.65mm"
-			(at 247.65 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.knowles.com/docs/default-source/default-document-library/sph0645lm4h-1-datasheet.pdf"
-			(at 247.65 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Knowles MEMS Microphone, 24-bit I2S, 65 dBA SNR, LGA-6"
-			(at 247.65 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Number" "SPH0645LM4H-1-8"
-			(at 247.65 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Knowles"
-			(at 247.65 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a7ab9aaf-d7ce-445d-96a8-b007c6b094ee")
-		)
-		(pin "2"
-			(uuid "b281a578-934f-462d-b9f8-6223a7ec6fc6")
-		)
-		(pin "3"
-			(uuid "fef85f9b-9fdf-44f0-9291-b4a1225bf990")
-		)
-		(pin "4"
-			(uuid "1c2a555e-dbd8-455a-8e25-6eb1f28c7fc3")
-		)
-		(pin "5"
-			(uuid "cba2c4ff-65b6-49b2-9bab-d1bcba548766")
-		)
-		(pin "6"
-			(uuid "ff2ae888-7fc4-4865-b960-ee4c8bf9033b")
-		)
-		(instances
-			(project "borealis-A1"
-				(path "/0bd91807-cbe0-4fdd-a6eb-22838b84d255"
-					(reference "MK1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:L")
 		(at 105.41 176.53 90)
 		(unit 1)
@@ -12897,6 +12766,122 @@
 		)
 	)
 	(symbol
+		(lib_id "Sensor_Audio:ICS-43434")
+		(at 247.65 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8d1b4359-0ead-4518-af17-cb7097b11dae")
+		(property "Reference" "MK1"
+			(at 249.7933 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "ICS-43434"
+			(at 249.7933 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Sensor_Audio:InvenSense_ICS-43434-6_3.5x2.65mm"
+			(at 247.65 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.invensense.com/wp-content/uploads/2016/02/DS-000069-ICS-43434-v1.2.pdf"
+			(at 247.65 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TDK InvenSense MEMS Microphone, 24-bit I2S, 65 dBA SNR, LGA-6"
+			(at 247.65 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "ICS-43434"
+			(at 247.65 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK InvenSense"
+			(at 247.65 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "3e8b95ce-2d91-4e9b-a66b-15bdded4f716")
+		)
+		(pin "3"
+			(uuid "8b55c379-344e-4917-98db-3bb3c17b730a")
+		)
+		(pin "1"
+			(uuid "0214b331-129c-466e-8137-a73b0b47fb87")
+		)
+		(pin "6"
+			(uuid "5c8cb765-7f4b-43c7-acd1-13f7767708fe")
+		)
+		(pin "5"
+			(uuid "0166cedd-cb30-4bbf-92c8-e28bca29ed32")
+		)
+		(pin "4"
+			(uuid "d3665ded-b64d-46a7-b253-05d3d035c679")
+		)
+		(instances
+			(project "borealis-A1"
+				(path "/0bd91807-cbe0-4fdd-a6eb-22838b84d255"
+					(reference "MK1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 156.21 20.32 0)
 		(unit 1)
@@ -13039,7 +13024,7 @@
 				)
 			)
 		)
-		(property "Part Number" "BSS138 "
+		(property "Part Number" "BSS138"
 			(at 215.9 148.59 90)
 			(hide yes)
 			(show_name no)
@@ -13247,7 +13232,7 @@
 				)
 			)
 		)
-		(property "Part Number" "BSS138 "
+		(property "Part Number" "BSS138"
 			(at 218.44 123.19 90)
 			(hide yes)
 			(show_name no)

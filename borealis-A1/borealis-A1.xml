@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <export version="E">
   <design>
-    <source>borealis-A1.kicad_sch</source>
-    <date>2026-08-13T22:58:10</date>
+    <source>/Users/dpeters/Documents/GitHub/borealis/borealis-hw/borealis-A1/borealis-A1.kicad_sch</source>
+    <date>2026-12-04T10:04:46</date>
     <tool>Eeschema 10.0.3</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
-        <title/>
+        <title>borealis-A1</title>
         <company/>
-        <rev/>
+        <rev>A1</rev>
         <date/>
         <source>borealis-A1.kicad_sch</source>
         <comment number="1" value=""/>
@@ -207,6 +207,7 @@
       <property name="Part Number" value="CL10B104KB8NNNC"/>
       <property name="Sheetname" value="borealis-A1"/>
       <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
+      <property name="dnp"/>
       <property name="ki_keywords" value="cap capacitor"/>
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/" tstamps="/"/>
@@ -308,14 +309,14 @@
       <value>220pF</value>
       <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
       <fields>
-        <field name="Manufacturer">GCM1555C1H221JA16D</field>
+        <field name="Manufacturer">Murata Electronics</field>
         <field name="Part Number">GCM1555C1H221JA16D</field>
         <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
-      <property name="Manufacturer" value="GCM1555C1H221JA16D"/>
+      <property name="Manufacturer" value="Murata Electronics"/>
       <property name="Part Number" value="GCM1555C1H221JA16D"/>
       <property name="Sheetname" value="borealis-A1"/>
       <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
@@ -561,26 +562,26 @@
       </units>
     </comp>
     <comp ref="MK1">
-      <value>SPH0645LM4H</value>
-      <footprint>Sensor_Audio:Knowles_SPH0645LM4H-6_3.5x2.65mm</footprint>
-      <datasheet>https://www.knowles.com/docs/default-source/default-document-library/sph0645lm4h-1-datasheet.pdf</datasheet>
-      <description>Knowles MEMS Microphone, 24-bit I2S, 65 dBA SNR, LGA-6</description>
+      <value>ICS-43434</value>
+      <footprint>Sensor_Audio:InvenSense_ICS-43434-6_3.5x2.65mm</footprint>
+      <datasheet>https://www.invensense.com/wp-content/uploads/2016/02/DS-000069-ICS-43434-v1.2.pdf</datasheet>
+      <description>TDK InvenSense MEMS Microphone, 24-bit I2S, 65 dBA SNR, LGA-6</description>
       <fields>
-        <field name="Part Number">SPH0645LM4H-1-8</field>
-        <field name="Manufacturer">Knowles</field>
-        <field name="Footprint">Sensor_Audio:Knowles_SPH0645LM4H-6_3.5x2.65mm</field>
-        <field name="Datasheet">https://www.knowles.com/docs/default-source/default-document-library/sph0645lm4h-1-datasheet.pdf</field>
-        <field name="Description">Knowles MEMS Microphone, 24-bit I2S, 65 dBA SNR, LGA-6</field>
+        <field name="Part Number">ICS-43434</field>
+        <field name="Manufacturer">TDK InvenSense</field>
+        <field name="Footprint">Sensor_Audio:InvenSense_ICS-43434-6_3.5x2.65mm</field>
+        <field name="Datasheet">https://www.invensense.com/wp-content/uploads/2016/02/DS-000069-ICS-43434-v1.2.pdf</field>
+        <field name="Description">TDK InvenSense MEMS Microphone, 24-bit I2S, 65 dBA SNR, LGA-6</field>
       </fields>
-      <libsource lib="Sensor_Audio" part="SPH0645LM4H" description="Knowles MEMS Microphone, 24-bit I2S, 65 dBA SNR, LGA-6"/>
-      <property name="Part Number" value="SPH0645LM4H-1-8"/>
-      <property name="Manufacturer" value="Knowles"/>
+      <libsource lib="Sensor_Audio" part="ICS-43434" description="TDK InvenSense MEMS Microphone, 24-bit I2S, 65 dBA SNR, LGA-6"/>
+      <property name="Part Number" value="ICS-43434"/>
+      <property name="Manufacturer" value="TDK InvenSense"/>
       <property name="Sheetname" value="borealis-A1"/>
       <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
-      <property name="ki_keywords" value="microphone MEMS I2S 24bit Knowles SPH0645LM4H Crawford"/>
-      <property name="ki_fp_filters" value="Knowles*SPH0645LM4H*"/>
+      <property name="ki_keywords" value="microphone MEMS 24bit I2S ICS-43434 TDK InvenSense"/>
+      <property name="ki_fp_filters" value="InvenSense*ICS*43434*"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>72024540-87c8-4c1f-976e-105a7b69c7ab</tstamps>
+      <tstamps>8d1b4359-0ead-4518-af17-cb7097b11dae</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -598,14 +599,14 @@
       <value>Q_NMOS_GSD</value>
       <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
       <fields>
-        <field name="Part Number">BSS138 </field>
+        <field name="Part Number">BSS138</field>
         <field name="Manufacturer">onsemi</field>
         <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Device" part="Q_NMOS_GSD" description="N-MOSFET transistor, gate/source/drain"/>
-      <property name="Part Number" value="BSS138 "/>
+      <property name="Part Number" value="BSS138"/>
       <property name="Manufacturer" value="onsemi"/>
       <property name="Sheetname" value="borealis-A1"/>
       <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
@@ -626,14 +627,14 @@
       <value>Q_NMOS_GSD</value>
       <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
       <fields>
-        <field name="Part Number">BSS138 </field>
+        <field name="Part Number">BSS138</field>
         <field name="Manufacturer">onsemi</field>
         <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Device" part="Q_NMOS_GSD" description="N-MOSFET transistor, gate/source/drain"/>
-      <property name="Part Number" value="BSS138 "/>
+      <property name="Part Number" value="BSS138"/>
       <property name="Manufacturer" value="onsemi"/>
       <property name="Sheetname" value="borealis-A1"/>
       <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
@@ -1390,18 +1391,18 @@
       </units>
     </comp>
     <comp ref="U3">
-      <value>VEML7700-TR</value>
-      <footprint>borealis:XDCR_VEML7700-TR</footprint>
-      <description>Optical Sensor Ambient 545nm I2C 4-SMD, J-Lead</description>
+      <value>VEML7700-TT</value>
+      <footprint>borealis:XDCR_VEML7700-TT</footprint>
+      <description>Optical Sensor Ambient 545nm I2C 4-SMD</description>
       <fields>
-        <field name="Part Number">VEML7700-TR</field>
+        <field name="Part Number">VEML7700-TT</field>
         <field name="Manufacturer">Vishay Intertech</field>
-        <field name="Footprint">borealis:XDCR_VEML7700-TR</field>
+        <field name="Footprint">borealis:XDCR_VEML7700-TT</field>
         <field name="Datasheet"/>
-        <field name="Description">Optical Sensor Ambient 545nm I2C 4-SMD, J-Lead</field>
+        <field name="Description">Optical Sensor Ambient 545nm I2C 4-SMD</field>
       </fields>
-      <libsource lib="borealis" part="VEML7700-TR" description="Optical Sensor Ambient 545nm I2C 4-SMD, J-Lead"/>
-      <property name="Part Number" value="VEML7700-TR"/>
+      <libsource lib="borealis" part="VEML7700-TT" description="Optical Sensor Ambient 545nm I2C 4-SMD"/>
+      <property name="Part Number" value="VEML7700-TT"/>
       <property name="Manufacturer" value="Vishay Intertech"/>
       <property name="Sheetname" value="borealis-A1"/>
       <property name="Sheetfile" value="borealis-A1.kicad_sch"/>
@@ -1630,26 +1631,26 @@
         <pin num="2" name="" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="Sensor_Audio" part="SPH0645LM4H">
-      <description>Knowles MEMS Microphone, 24-bit I2S, 65 dBA SNR, LGA-6</description>
-      <docs>https://www.knowles.com/docs/default-source/default-document-library/sph0645lm4h-1-datasheet.pdf</docs>
+    <libpart lib="Sensor_Audio" part="ICS-43434">
+      <description>TDK InvenSense MEMS Microphone, 24-bit I2S, 65 dBA SNR, LGA-6</description>
+      <docs>https://www.invensense.com/wp-content/uploads/2016/02/DS-000069-ICS-43434-v1.2.pdf</docs>
       <footprints>
-        <fp>Knowles*SPH0645LM4H*</fp>
+        <fp>InvenSense*ICS*43434*</fp>
       </footprints>
       <fields>
         <field name="Reference">MK</field>
-        <field name="Value">SPH0645LM4H</field>
-        <field name="Footprint">Sensor_Audio:Knowles_SPH0645LM4H-6_3.5x2.65mm</field>
-        <field name="Datasheet">https://www.knowles.com/docs/default-source/default-document-library/sph0645lm4h-1-datasheet.pdf</field>
-        <field name="Description">Knowles MEMS Microphone, 24-bit I2S, 65 dBA SNR, LGA-6</field>
+        <field name="Value">ICS-43434</field>
+        <field name="Footprint">Sensor_Audio:InvenSense_ICS-43434-6_3.5x2.65mm</field>
+        <field name="Datasheet">https://www.invensense.com/wp-content/uploads/2016/02/DS-000069-ICS-43434-v1.2.pdf</field>
+        <field name="Description">TDK InvenSense MEMS Microphone, 24-bit I2S, 65 dBA SNR, LGA-6</field>
       </fields>
       <pins>
         <pin num="1" name="WS" type="input"/>
-        <pin num="2" name="SEL" type="input"/>
+        <pin num="2" name="LR" type="input"/>
         <pin num="3" name="GND" type="power_in"/>
-        <pin num="4" name="BCLK" type="input"/>
+        <pin num="4" name="SCK" type="input"/>
         <pin num="5" name="VDD" type="power_in"/>
-        <pin num="6" name="DATA" type="output"/>
+        <pin num="6" name="SD" type="output"/>
       </pins>
     </libpart>
     <libpart lib="Switch" part="SW_Push">
@@ -1793,15 +1794,15 @@
         <pin num="6" name="SW" type="power_out"/>
       </pins>
     </libpart>
-    <libpart lib="borealis" part="VEML7700-TR">
-      <description>Optical Sensor Ambient 545nm I2C 4-SMD, J-Lead</description>
+    <libpart lib="borealis" part="VEML7700-TT">
+      <description>Optical Sensor Ambient 545nm I2C 4-SMD</description>
       <fields>
         <field name="Reference">U</field>
-        <field name="Value">VEML7700-TR</field>
-        <field name="Footprint">borealis:XDCR_VEML7700-TR</field>
+        <field name="Value">VEML7700-TT</field>
+        <field name="Footprint">borealis:XDCR_VEML7700-TT</field>
         <field name="Datasheet"/>
-        <field name="Description">Optical Sensor Ambient 545nm I2C 4-SMD, J-Lead</field>
-        <field name="Part Number">VEML7700-TR</field>
+        <field name="Description">Optical Sensor Ambient 545nm I2C 4-SMD</field>
+        <field name="Part Number">VEML7700-TT</field>
         <field name="Manufacturer">Vishay Intertech</field>
       </fields>
       <pins>
@@ -1826,7 +1827,7 @@
       <uri>${KICAD10_SYMBOL_DIR}/Switch.kicad_sym</uri>
     </library>
     <library logical="borealis">
-      <uri>${KIPRJMOD}/borealis.kicad_sym</uri>
+      <uri>${KIPRJMOD}/../lib/borealis.kicad_sym</uri>
     </library>
   </libraries>
   <nets>
@@ -1878,7 +1879,7 @@
       <node ref="J3" pin="B1" pinfunction="GND_B1" pintype="passive"/>
       <node ref="J3" pin="B12" pinfunction="GND_B12" pintype="passive"/>
       <node ref="J3" pin="S1" pinfunction="SHIELD_S1" pintype="passive"/>
-      <node ref="MK1" pin="2" pinfunction="SEL_2" pintype="input"/>
+      <node ref="MK1" pin="2" pinfunction="LR_2" pintype="input"/>
       <node ref="MK1" pin="3" pinfunction="GND_3" pintype="power_in"/>
       <node ref="Q2" pin="2" pinfunction="S_2" pintype="passive"/>
       <node ref="R12" pin="2" pintype="passive"/>
@@ -1925,7 +1926,7 @@
       <node ref="U3" pin="4" pinfunction="SDA_4" pintype="bidirectional"/>
     </net>
     <net code="6" name="I2S_CLK" class="Default">
-      <node ref="MK1" pin="4" pinfunction="BCLK_4" pintype="input"/>
+      <node ref="MK1" pin="4" pinfunction="SCK_4" pintype="input"/>
       <node ref="U2" pin="11" pinfunction="RXD_11" pintype="bidirectional"/>
     </net>
     <net code="7" name="I2S_DATA" class="Default">
@@ -1990,8 +1991,8 @@
       <node ref="J3" pin="B5" pinfunction="CC2_B5" pintype="bidirectional"/>
       <node ref="R13" pin="1" pintype="passive"/>
     </net>
-    <net code="20" name="Net-(MK1-DATA)" class="Default">
-      <node ref="MK1" pin="6" pinfunction="DATA_6" pintype="output"/>
+    <net code="20" name="Net-(MK1-SD)" class="Default">
+      <node ref="MK1" pin="6" pinfunction="SD_6" pintype="output"/>
       <node ref="R14" pin="1" pintype="passive"/>
       <node ref="R9" pin="2" pintype="passive"/>
     </net>

@@ -10,4 +10,4 @@ _autosave-*
 .DS_Store
 
 # JLCPCB order files: kept locally, not published
-**/production/JLCPCB/
+**/JLCPCB/

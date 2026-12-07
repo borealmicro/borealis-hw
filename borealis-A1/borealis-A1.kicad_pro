@@ -254,7 +254,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "A1"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -700,7 +700,7 @@
         "uuid": "0bd91807-cbe0-4fdd-a6eb-22838b84d255"
       }
     ],
-    "used_designators": "#PWR38-40,C13,R21-23,U3",
+    "used_designators": "MK1-2",
     "variants": []
   },
   "sheets": [
