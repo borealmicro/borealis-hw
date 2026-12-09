@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "borealis") (type "KiCad") (uri "${KIPRJMOD}/../lib/borealis.pretty") (options "") (descr "Borealis footprints, shared by all boards"))
+)

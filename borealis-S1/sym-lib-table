@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "borealis")(type "KiCad")(uri "${KIPRJMOD}/../lib/borealis.kicad_sym")(options "")(descr "Borealis symbols, shared by all boards"))
+)
